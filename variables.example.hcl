@@ -1,0 +1,6 @@
+DB_HOST            = "mariadb.service.consul"
+DB_PORT            = "3306"
+DB_NAME            = "n8n"
+DB_USER            = "n8n_user"
+DB_PASSWORD        = "REDACTED"
+N8N_ENCRYPTION_KEY = "REDACTED"
